@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Örnek Mağaza</title>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date()); gtag('config', 'G-XXXXXXX');
+    !function(f,b,e,v,n,t,s){/* Meta Pixel */}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '000000000'); fbq('track', 'PageView');
+  </script>
+</head>
+<body>
+  <h1>Kışın en sıcak indirimleri</h1>
+  <form id="bulten" action="http://api.ornek-magaza.com/bulten" method="post">
+    <input type="email" name="email" placeholder="E-posta adresiniz">
+    <label><input type="checkbox" name="kampanya" checked> Kampanya e-bültenine abone olmak istiyorum</label>
+    <button>Abone ol</button>
+  </form>
+  <a href="/kayit.html">Üye ol</a>
+</body>
+</html>

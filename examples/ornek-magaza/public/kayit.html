@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><title>Üye ol</title></head>
+<body>
+  <h1>Üye ol</h1>
+  <form id="kayit">
+    <input name="ad_soyad" placeholder="Ad soyad">
+    <input type="email" name="email" placeholder="E-posta">
+    <input type="tel" name="telefon" placeholder="Telefon">
+    <input name="tckn" placeholder="TC kimlik no (fatura için)">
+    <label><input type="checkbox" name="kosullar" required>
+      Üyelik sözleşmesini okudum, kabul ediyorum ve kişisel verilerimin işlenmesine açık rıza veriyorum.</label>
+    <button>Kayıt ol</button>
+  </form>
+  <script>
+    document.getElementById('kayit').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const veri = Object.fromEntries(new FormData(e.target));
+      localStorage.setItem('tckn', veri.tckn);
+      await fetch('/api/kayit?email=' + encodeURIComponent(veri.email), { method: 'POST', body: JSON.stringify(veri) });
+      location.href = '/';
+    });
+  </script>
+</body>
+</html>

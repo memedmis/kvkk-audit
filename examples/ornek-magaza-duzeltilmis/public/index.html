@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Örnek Mağaza</title>
+  <!-- İzleme kodları yalnız kullanıcı kabul ederse cerez-onay.js tarafından yüklenir. -->
+  <script src="/cerez-onay.js" defer></script>
+</head>
+<body>
+  <h1>Kışın en sıcak indirimleri</h1>
+  <form id="bulten" action="/api/bulten" method="post">
+    <input type="email" name="email" placeholder="E-posta adresiniz">
+    <label><input type="checkbox" name="kampanya" required> Kampanya e-bülteni almak istiyorum (İYS'ye kaydedilir, istediğiniz zaman ret edebilirsiniz).</label>
+    <p><a href="/aydinlatma-metni.html">Aydınlatma Metni</a></p>
+    <button>Abone ol</button>
+  </form>
+  <a href="/kayit.html">Üye ol</a>
+  <footer><a href="/cerez-politikasi.html">Çerez Politikası</a> · <a href="/aydinlatma-metni.html">KVKK</a></footer>
+</body>
+</html>

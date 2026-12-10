@@ -1,0 +1,10 @@
+{
+  "name": "kvkk-denetim",
+  "version": "0.1.0",
+  "description": "Web projelerini 6698 sayılı KVKK açısından denetleyen ve düzelten Türkçe skill: 15 otomatik kod kontrolü, elle kontrol listesi, rapor.",
+  "author": { "name": "zeusgromx" },
+  "homepage": "https://github.com/zeusgromx/kvkk-denetim",
+  "repository": "https://github.com/zeusgromx/kvkk-denetim",
+  "license": "MIT",
+  "keywords": ["kvkk", "gdpr", "privacy", "kisisel-veri", "cerez", "compliance", "turkce", "skill"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "kvkk-denetim",
+  "private": true,
+  "type": "module",
+  "description": "Repo içi test komutları. Skill ve tarayıcı plugins/kvkk-denetim altındadır.",
+  "scripts": {
+    "test": "node --test test/tara.test.mjs",
+    "tara": "node plugins/kvkk-denetim/skills/kvkk-denetim/scripts/tara.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

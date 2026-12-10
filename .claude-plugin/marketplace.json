@@ -1,0 +1,12 @@
+{
+  "name": "kvkk-denetim",
+  "owner": { "name": "zeusgromx" },
+  "metadata": { "description": "Yapay zekâ ajanlarıyla KVKK uyum denetimi." },
+  "plugins": [
+    {
+      "name": "kvkk-denetim",
+      "source": "./plugins/kvkk-denetim",
+      "description": "Web projelerini KVKK açısından tarar ve düzeltir: çerez onayı, aydınlatma, açık rıza, loglar, TCKN, yurt dışı aktarım, İYS."
+    }
+  ]
+}

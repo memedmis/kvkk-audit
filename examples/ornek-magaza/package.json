@@ -1,0 +1,10 @@
+{
+  "name": "ornek-magaza",
+  "private": true,
+  "dependencies": {
+    "express": "^5.1.0",
+    "@sentry/node": "^10.0.0",
+    "mixpanel": "^0.18.0",
+    "pg": "^8.16.0"
+  }
+}
