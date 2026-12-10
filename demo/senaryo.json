@@ -1,7 +1,7 @@
 {
-  "baslik": "kvkk-denetim",
+  "baslik": "kvkk-audit",
   "adimlar": [
-    {"tur": "kart", "baslik": "kvkk-denetim", "satirlar": ["Web projeni 6698 sayılı KVKK açısından tara ve düzelt", "Claude Code skill'i · 15 otomatik kod kontrolü · Türkçe rapor"], "sure": 2.5},
+    {"tur": "kart", "baslik": "kvkk-audit", "satirlar": ["Web projeni 6698 sayılı KVKK açısından tara ve düzelt", "Claude Code skill'i · 15 otomatik kod kontrolü · Türkçe rapor"], "sure": 2.5},
     {"tur": "komut", "goster": "node tara.mjs examples/ornek-magaza --kisa", "calistir": ["node", "plugins/kvkk-denetim/skills/kvkk-denetim/scripts/tara.mjs", "examples/ornek-magaza", "--kisa", "--renk"], "bekle": 5},
     {"tur": "kart", "baslik": "Skill bulguları düzeltir", "satirlar": ["çerez onayı + Consent Mode · aydınlatma bağlantısı · ayrı rıza kutuları", "log maskeleme · TCKN toplanmıyor · hesap silme · HTTPS · İYS", "(examples/ornek-magaza-duzeltilmis)"], "sure": 3.5},
     {"tur": "komut", "goster": "node tara.mjs examples/ornek-magaza-duzeltilmis --kisa", "calistir": ["node", "plugins/kvkk-denetim/skills/kvkk-denetim/scripts/tara.mjs", "examples/ornek-magaza-duzeltilmis", "--kisa", "--renk"], "bekle": 3.5, "temizle": true}

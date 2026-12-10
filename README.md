@@ -1,4 +1,4 @@
-# 🛡️ kvkk-denetim
+# 🛡️ kvkk-audit
 
 **Web projeni 6698 sayılı KVKK açısından yapay zekâ ajanıyla tara ve düzelt.**
 
@@ -48,7 +48,7 @@ sözleşme ve 5 iş günü bildirim (m.9, 7499 sayılı Kanunla değişik), 30 g
 ### Claude Code
 
 ```
-/plugin marketplace add zeusgromx/kvkk-denetim
+/plugin marketplace add zeusgromx/kvkk-audit
 /plugin install kvkk-denetim@kvkk-denetim
 ```
 
@@ -63,8 +63,8 @@ Sonra projende: **"Bu projeyi KVKK açısından denetle"**.
 Node.js 20+ yeterli, bağımlılık yok:
 
 ```bash
-git clone https://github.com/zeusgromx/kvkk-denetim
-node kvkk-denetim/plugins/kvkk-denetim/skills/kvkk-denetim/scripts/tara.mjs ./projem
+git clone https://github.com/zeusgromx/kvkk-audit
+node kvkk-audit/plugins/kvkk-denetim/skills/kvkk-denetim/scripts/tara.mjs ./projem
 ```
 
 | Seçenek | |
@@ -94,7 +94,7 @@ Yüksek seviyeli bulgu varsa çıkış kodu `2` olur; CI'da adım olarak kullan�
 ## Katkı
 
 Yanlış pozitif/gözden kaçan örnekleri, yeni kontrol önerilerini ve mevzuat güncellemelerini
-[issue](https://github.com/zeusgromx/kvkk-denetim/issues) olarak aç. Değişiklikten sonra `npm test`.
+[issue](https://github.com/zeusgromx/kvkk-audit/issues) olarak aç. Değişiklikten sonra `npm test`.
 
 ## Lisans
 
