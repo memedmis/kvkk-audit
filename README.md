@@ -52,6 +52,8 @@ sözleşme ve 5 iş günü bildirim (m.9, 7499 sayılı Kanunla değişik), 30 g
 /plugin install kvkk-denetim@kvkk-denetim
 ```
 
+> **Not:** `@` işaretinden sonraki ad repo adı (`kvkk-audit`) değil, eklenti kataloğunun adıdır (`kvkk-denetim`). Bu ad `.claude-plugin/marketplace.json` dosyasındaki `name` alanından gelir. Kurulu katalogları `/plugin marketplace list` ile görebilirsin ([#1](https://github.com/zeusgromx/kvkk-audit/issues/1)).
+
 Sonra projende: **"Bu projeyi KVKK açısından denetle"**.
 
 ### Diğer ajanlar (Codex, Cursor, Gemini CLI…)
